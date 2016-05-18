@@ -1,3 +1,9 @@
-Welcome to the FreshWilderness wiki!
+![](https://raw.githubusercontent.com/MarkehMe/FreshWilderness/master/media/fresh-wilderness.png)
 
-This isn't set up at all yet. The plugin is not quite ready - so please just Star or Watch the project until I finish 😄 
+Regenerate wilderness chunks after a specific amount of time.
+
+## Table of Contents 
+
+* [Configuration](configuration)
+* [Permissions](permissions)
+
