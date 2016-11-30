@@ -13,3 +13,6 @@ A chunk is inactive when the amount of time specified in ```secondsBetweenResets
 
 ## Does the check run when land is unclaimed?
 Yes. If ```logWhenUnclaimed``` is set to true, it will log it as a change. 
+
+## Won't it be slow to regenerate the chunk?
+We reference the server methods directly and call the chunk generate method - so it's generates at the normal speed! We also run ```removeMaterialsOnRegen``` block placements using the Minecraft methods, not the Bukkit methods - so its fast (like FAWE fast). You have nothing to worry about in terms of speed. 
