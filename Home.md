@@ -4,7 +4,7 @@ Regenerate wilderness chunks after a specific amount of time.
 
 ## Table of Contents 
 
-* [F.A.Q](faq)
+* [Frequently Asked Questions](faq)
 * [Configuration](configuration)
 * [Permissions](permissions)
 * [Compiling](compiling)
