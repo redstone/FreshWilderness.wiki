@@ -1,5 +1,3 @@
-# Compiling
-
 To ensure FreshWilderness is as quick as possible we access the Minecraft API directly instead of using the Bukkit API, as the Bukkit API would be much slower. 
 
 As another performance gain, FreshWilderness doesn't use reflection. But instead FreshWilderness is compiled against every version of Spigot. 
