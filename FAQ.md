@@ -1,6 +1,6 @@
-# Frequently Asked Questions
-
 Due to the increased popularity of this plugin I've been getting a lot of questions. So hopefully this here will answer your questions.
+
+If none of these 'Frequently Asked Questions' answers your question, please ask! 
 
 ## How does Fresh Wilderness work? 
 Simply put; when a wilderness chunk becomes inactive based on a certain amount of time, the chunk will regenerate based on your configuration. This time is specified in ```secondsBetweenResets```
