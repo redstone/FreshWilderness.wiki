@@ -1,5 +1,3 @@
-# Configuration
-
 The configuration file is generated on startup in plugins/FreshWilderness/config.json
 
 This file is in a json format, so be sure to run it through a [lint check](http://jsonlint.com/) before loading it onto your server.
