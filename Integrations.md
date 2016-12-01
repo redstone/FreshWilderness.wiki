@@ -1,5 +1,3 @@
-# Integrations 
-
 Fresh Wilderness on its own does not do much. However, it integrations seamlessly with the following plugins:
 
 * FactionsFramework
