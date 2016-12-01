@@ -2,6 +2,12 @@ Due to the increased popularity of this plugin I've been getting a lot of questi
 
 If none of these 'Frequently Asked Questions' answers your question, please ask! 
 
+* [How does Fresh Wilderness work?](#how-does-fresh-wilderness-work)
+* [Won't regenerating a chunk make it easier for people to get diamonds?](#wont-regenerating-a-chunk-make-it-easier-for-people-to-get-diamonds)
+* [What makes a chunk inactive?](#what-makes-a-chunk-inactive)
+* [Does the check run when land is unclaimed?](#does-the-check-run-when-land-is-unclaimed)
+* [Won't it be slow to regenerate the chunk?](#wont-it-be-slow-to-regenerate-the-chunk)
+
 ## How does Fresh Wilderness work? 
 Simply put; when a wilderness chunk becomes inactive based on a certain amount of time, the chunk will regenerate based on your configuration. This time is specified in ```secondsBetweenResets```
 
@@ -12,7 +18,7 @@ You can configure Fresh Wilderness to strip out important ores. See ```removeMat
 A chunk is inactive when the amount of time specified in ```secondsBetweenResets``` has passed since a block has been broken or placed in the chunk. 
 
 ## Does the check run when land is unclaimed?
-Yes. If ```logWhenUnclaimed``` is set to true, it will log it as a change. 
+Yes. If ```logWhenUnclaimed``` is set to true and the plugin supports it, the plugin will log it as a change. 
 
 ## Won't it be slow to regenerate the chunk?
-We reference the server methods directly and call the chunk generate method - so it's generates at the normal speed! We also run ```removeMaterialsOnRegen``` block placements using the Minecraft methods, not the Bukkit methods - so its fast (like FAWE fast). You have nothing to worry about in terms of speed. 
+The plugin references the server methods directly and call the chunk generate method - so it's generates at the normal speed! Also ```removeMaterialsOnRegen``` block placements uses the nms methods, not the Bukkit API methods - so its fast (like FAWE fast). You have nothing to worry about in terms of speed. 
