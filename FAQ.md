@@ -7,6 +7,7 @@ If none of these 'Frequently Asked Questions' answers your question, please ask!
 * [What makes a chunk inactive?](#what-makes-a-chunk-inactive)
 * [Does the check run when land is unclaimed?](#does-the-check-run-when-land-is-unclaimed)
 * [Won't it be slow to regenerate the chunk?](#wont-it-be-slow-to-regenerate-the-chunk)
+* [Will this work with EpicWorldGenerator, and other custom world generators?](#will-this-work-with-epicworldgenerator-and-other-custom-world-generators)
 
 ## How does Fresh Wilderness work? 
 Simply put; when a wilderness chunk becomes inactive based on a certain amount of time, the chunk will regenerate based on your configuration. This time is specified in ```secondsBetweenResets```
