@@ -22,7 +22,7 @@ A chunk is inactive when the amount of time specified in ```secondsBetweenResets
 Yes. If ```logWhenUnclaimed``` is set to true and the plugin supports it, the plugin will log it as a change. 
 
 ## Won't it be slow to regenerate the chunk?
-The plugin references the server methods directly and call the chunk generate method - so it's generates at the normal speed! Also ```removeMaterialsOnRegen``` block placements uses the nms methods, not the Bukkit API methods - so its fast (like FAWE fast). You have nothing to worry about in terms of speed. 
+The plugin references the server methods directly and calls the chunk generate method - so it generates at the normal speed! Also ```removeMaterialsOnRegen``` block placements uses the nms methods, not the Bukkit API methods - so its fast (like FAWE fast). You have nothing to worry about in terms of speed. 
 
 ## Will this work with EpicWorldGenerator, and other custom world generators?
 Yes! Unless the world generator is doing something odd - if you have a bug please report it as an issue on the GitHub page. 
